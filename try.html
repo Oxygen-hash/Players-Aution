@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Village League Auction</title>
+    <link rel="stylesheet" href="try.css">
+</head>
+<body> 
+    <div class="bck"></div>
+    
+    <div class="timer" id="timer">100</div>
+
+    <!-- Bid Input Container -->
+    <div class="bid-input-container">
+        <input type="number" id="bidAmount" class="bid-input" placeholder="Enter amount" value="0.5">
+        <button class="add-bid-btn" onclick="addToCurrentBid()">ADD BID</button>
+    </div>
+
+    <!-- Celebration GIFs -->
+    <div class="celebration" id="celebration"></div>
+    <div class="unsold-celebration" id="unsoldCelebration"></div>
+    
+    <!-- Status Text - Ab yeh show nahi hoga -->
+    <div class="status" id="statusText"></div>
+
+    <div class="auction-box">
+        <div class="content-row">
+            <div class="price-box base">
+                BASE PRICE <br>
+                PKR <span id="basePrice">1</span> Cr
+            </div>
+
+            <div class="player-img-wrapper">
+                <div class="player-img" id="playerImage"></div>
+            </div>
+
+            <div class="price-box current">
+                CURRENT BID <br>
+                PKR <span id="currentBid">1</span> Cr
+            </div>
+        </div>
+
+        <div class="player-name" id="playerName">
+            MUHAMMAD ALI RAZA (All-Rounder)
+        </div>
+
+        <div class="speciality" id="speciality">
+            RIGHT HAND BATTER & RIGHT ARM MEDIUM FAST BOWLER
+        </div>
+    </div>
+
+    <script src="try.js"></script>
+</body>
+</html>
